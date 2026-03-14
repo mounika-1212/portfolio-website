@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About - Mounika Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 2s ease-out;
+}
+.animate-delay-1 {
+  animation-delay: 1s;
+}
+.animate-delay-2 {
+  animation-delay: 2s;
+}
+@keyframes wordFade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-word {
+  animation: wordFade 1s ease-out forwards;
+  opacity: 0;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+.animate-word:last-child {
+  margin-right: 0;
+}
+h1:hover .animate-word {
+  color: #ff6b6b;
+  text-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+  transition: color 0.3s, text-shadow 0.3s;
+}
+h2:hover {
+  color: #3b82f6;
+  transition: color 0.3s;
+}
+p:hover {
+  background-color: rgba(59, 130, 246, 0.1);
+  transition: background-color 0.3s;
+}
+</style>
+</head>
+
+<body class="bg-gray-100">
+
+<header class="bg-gray-900 text-white p-4 flex justify-between items-center shadow-lg">
+
+<div class="flex items-center space-x-3">
+  <div class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-3 py-2 rounded-lg font-bold text-xl shadow-md">
+    MR
+  </div>
+  <span class="text-lg font-semibold">Mounika</span>
+</div>
+
+<nav class="space-x-6">
+
+<a href="home.html" class="hover:text-blue-400 transition duration-300">Home</a>
+<a href="about.html" class="hover:text-blue-400 transition duration-300">About</a>
+<a href="project.html" class="hover:text-blue-400 transition duration-300">Projects</a>
+<a href="contact.html" class="hover:text-blue-400 transition duration-300">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- Hero Section -->
+<section class="text-gray-800 flex items-center justify-center min-h-[50vh]">
+  <div class="container mx-auto text-center">
+    <h1 class="font-bold mb-4 font-serif" style="font-size: 10vw;">
+      <span class="animate-word" style="animation-delay: 0s">Welcome</span>
+      <span class="animate-word" style="animation-delay: 0.5s">to</span>
+      <span class="animate-word" style="animation-delay: 1s">my</span>
+      <span class="animate-word" style="animation-delay: 1.5s">portfolio</span>
+    </h1>
+  </div>
+</section>
+
+<!-- About Section -->
+<section class="p-10 bg-white animate-fade-in animate-delay-1">
+<h2 class="text-3xl font-bold mb-8 text-center">Who I Am</h2>
+<div class="flex items-center gap-10 max-w-6xl mx-auto">
+<div class="w-2/3">
+<p class="text-lg mb-4">
+Hello! My name is <b>Mounika</b>. I am currently pursuing my <b>MSc in Computer Science</b> at Kongu Engineering College. My passion lies in learning new technologies and developing creative solutions through programming.
+</p>
+<p class="text-lg mb-4">
+I specialize in web development, utilizing HTML, CSS, Tailwind CSS, and JavaScript to build responsive and user-friendly websites. Additionally, I have a strong foundation in Python, SQL, and data visualization techniques, which allow me to handle backend logic and data analysis effectively.
+</p>
+<p class="text-lg">
+📍 Based in Erode, Tamil Nadu, India
+</p>
+</div>
+<div class="w-1/3">
+<img src="https://picsum.photos/seed/mounika/300/300" class="rounded-lg shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105 mx-auto">
+</div>
+</div>
+</section>
+
+<!-- Education Section -->
+<section class="p-10 bg-gray-200">
+<h2 class="text-3xl font-bold mb-8 text-center">Education</h2>
+<div class="max-w-4xl mx-auto space-y-6">
+<div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+<div class="flex items-center mb-4">
+<i class="fas fa-graduation-cap text-3xl text-blue-600 mr-4"></i>
+<div>
+<h3 class="text-xl font-bold text-blue-600">MSc Computer Science</h3>
+<p class="text-gray-600">Kongu Engineering College</p>
+<p class="text-gray-600">2024 - 2026</p>
+</div>
+</div>
+<p class="mt-2 text-gray-700">Focusing on advanced computer science concepts, software engineering, and emerging technologies.</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+<div class="flex items-center mb-4">
+<i class="fas fa-school text-3xl text-green-600 mr-4"></i>
+<div>
+<h3 class="text-xl font-bold text-green-600">12th Standard (HSC)</h3>
+<p class="text-gray-600">Reliance Matric Hr Sec School</p>
+<p class="text-gray-600">Completed</p>
+</div>
+</div>
+<p class="mt-2 text-gray-700">Higher Secondary Education with focus on science and mathematics.</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+<div class="flex items-center mb-4">
+<i class="fas fa-school text-3xl text-purple-600 mr-4"></i>
+<div>
+<h3 class="text-xl font-bold text-purple-600">11th Standard</h3>
+<p class="text-gray-600">Reliance Matric Hr Sec School</p>
+<p class="text-gray-600">Completed</p>
+</div>
+</div>
+<p class="mt-2 text-gray-700">Intermediate education building foundation in core subjects.</p>
+</div>
+<div class="bg-white p-6 rounded-lg shadow-lg hover:shadow-xl transition duration-300">
+<div class="flex items-center mb-4">
+<i class="fas fa-school text-3xl text-red-600 mr-4"></i>
+<div>
+<h3 class="text-xl font-bold text-red-600">10th Standard (SSLC)</h3>
+<p class="text-gray-600">Reliance Matric Hr Sec School</p>
+<p class="text-gray-600">Completed</p>
+</div>
+</div>
+<p class="mt-2 text-gray-700">Secondary education completing basic curriculum.</p>
+</div>
+</div>
+</section>
+
+<!-- Interests Section -->
+<section class="p-10 bg-white">
+<h2 class="text-3xl font-bold mb-8 text-center">Interests & Hobbies</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+<div class="text-center p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+<i class="fas fa-code text-4xl text-blue-500 mb-4"></i>
+<h3 class="font-bold text-xl mb-2">Coding</h3>
+<p>Love solving problems through code and learning new programming languages.</p>
+</div>
+<div class="text-center p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+<i class="fas fa-chart-line text-4xl text-green-500 mb-4"></i>
+<h3 class="font-bold text-xl mb-2">Data Analysis</h3>
+<p>Passionate about turning data into meaningful insights and visualizations.</p>
+</div>
+<div class="text-center p-6 bg-gray-50 rounded-lg shadow hover:shadow-lg transition">
+<i class="fas fa-users text-4xl text-purple-500 mb-4"></i>
+<h3 class="font-bold text-xl mb-2">Collaboration</h3>
+<p>Enjoy working in teams and contributing to open-source projects.</p>
+</div>
+</div>
+</section>
+
+<footer class="bg-blue-600 text-white p-6 text-center">
+  <p>&copy; 2024 Mounika. All rights reserved.</p>
+  <div class="mt-4 space-x-4">
+    <a href="#" class="hover:text-gray-300"><i class="fab fa-linkedin"></i></a>
+    <a href="#" class="hover:text-gray-300"><i class="fab fa-github"></i></a>
+    <a href="#" class="hover:text-gray-300"><i class="fab fa-twitter"></i></a>
+  </div>
+</footer>
+
+</body>
+</html>
